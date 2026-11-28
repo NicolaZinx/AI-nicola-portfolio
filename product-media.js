@@ -1,0 +1,1 @@
+(()=>{const videos=[...document.querySelectorAll('.product-demos video')];videos.forEach(video=>video.addEventListener('play',()=>{videos.forEach(other=>{if(other!==video)other.pause()})}));})();

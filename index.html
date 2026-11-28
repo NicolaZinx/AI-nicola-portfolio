@@ -4,459 +4,1665 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>杨幸 Nicola | AI教育实践与研究</title>
+<title>杨幸 Nicola｜AI教育、产品实践与硬件研究</title>
 <style>
+
+
+
         :root {
+
+
+
             --primary: #2563eb;
+
+
+
             --secondary: #1e40af;
+
+
+
             --accent: #f59e0b;
+
+
+
             --light: #f8fafc;
+
+
+
             --dark: #1e293b;
+
+
+
             --shadow: rgba(0, 0, 0, 0.08);
+
+
+
         }
+
+
+
         
+
+
+
         * {
+
+
+
             margin: 0;
+
+
+
             padding: 0;
+
+
+
             box-sizing: border-box;
+
+
+
             font-family: system-ui, -apple-system, sans-serif;
+
+
+
         }
+
+
+
         
+
+
+
         body {
+
+
+
             background-color: var(--light);
+
+
+
             color: var(--dark);
+
+
+
             line-height: 1.7;
+
+
+
             padding: 1rem;
+
+
+
         }
+
+
+
         
+
+
+
         .container {
+
+
+
             max-width: 1200px;
+
+
+
             margin: 2rem auto;
+
+
+
             padding: 2.5rem;
+
+
+
             background: white;
+
+
+
             box-shadow: 0 8px 30px var(--shadow);
+
+
+
             border-radius: 16px;
+
+
+
         }
+
+
+
         
+
+
+
         header {
+
+
+
             display: flex;
+
+
+
             flex-wrap: wrap;
+
+
+
             justify-content: space-between;
+
+
+
             align-items: center;
+
+
+
             padding: 1.5rem 0;
+
+
+
             border-bottom: 2px solid var(--primary);
+
+
+
             margin-bottom: 2rem;
+
+
+
         }
+
+
+
         
+
+
+
         .profile-info {
+
+
+
             flex: 2;
+
+
+
         }
+
+
+
         
+
+
+
         .profile-image {
+
+
+
             flex: 1;
+
+
+
             display: flex;
+
+
+
             justify-content: flex-end;
+
+
+
         }
+
+
+
         
+
+
+
         .profile-avatar {
+
+
+
             width: 160px;
+
+
+
             height: 160px;
+
+
+
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+
+
             border-radius: 50%;
+
+
+
             display: flex;
+
+
+
             align-items: center;
+
+
+
             justify-content: center;
+
+
+
             color: white;
+
+
+
             font-size: 52px;
+
+
+
             font-weight: bold;
+
+
+
             box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+
+
+
         }
+
+
+
         
+
+
+
         h1 {
+
+
+
             color: var(--primary);
+
+
+
             font-size: 2.5rem;
+
+
+
             margin-bottom: 1rem;
+
+
+
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+
+
             -webkit-background-clip: text;
+
+
+
             -webkit-text-fill-color: transparent;
+
+
+
         }
+
+
+
         
+
+
+
         h2 {
+
+
+
             color: var(--secondary);
+
+
+
             font-size: 1.5rem;
+
+
+
             font-weight: 500;
+
+
+
             margin-bottom: 1rem;
+
+
+
         }
+
+
+
         
+
+
+
         .tag-container {
+
+
+
             display: flex;
+
+
+
             flex-wrap: wrap;
+
+
+
             gap: 0.8rem;
+
+
+
             margin: 1.2rem 0;
+
+
+
         }
+
+
+
         
+
+
+
         .tag {
+
+
+
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+
+
             color: white;
+
+
+
             padding: 0.5rem 1rem;
+
+
+
             border-radius: 20px;
+
+
+
             font-size: 0.9rem;
+
+
+
             box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+
+
+
             transition: transform 0.2s, box-shadow 0.2s;
+
+
+
         }
+
+
+
         
+
+
+
         .tag:hover {
+
+
+
             transform: translateY(-2px);
+
+
+
             box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+
+
+
         }
+
+
+
         
+
+
+
         .mentor {
+
+
+
             font-style: italic;
+
+
+
             color: var(--secondary);
+
+
+
             margin-bottom: 1.2rem;
+
+
+
             padding: 1rem;
+
+
+
             background: rgba(37, 99, 235, 0.05);
+
+
+
             border-radius: 8px;
+
+
+
         }
+
+
+
         
+
+
+
         .roles {
+
+
+
             margin: 1.5rem 0;
+
+
+
             font-weight: 500;
+
+
+
         }
+
+
+
         
+
+
+
         .roles ul {
+
+
+
             margin-top: 0.8rem;
+
+
+
         }
+
+
+
         
+
+
+
         .roles li {
+
+
+
             margin-bottom: 0.5rem;
+
+
+
             padding-left: 1.5rem;
+
+
+
             position: relative;
+
+
+
         }
+
+
+
         
+
+
+
         .roles li::before {
+
+
+
             content: "•";
+
+
+
             color: var(--primary);
+
+
+
             position: absolute;
+
+
+
             left: 0;
+
+
+
             font-weight: bold;
+
+
+
         }
+
+
+
         
+
+
+
         .summary {
+
+
+
             background: linear-gradient(to right, rgba(37, 99, 235, 0.1), transparent);
+
+
+
             padding: 1.5rem;
+
+
+
             border-left: 4px solid var(--accent);
+
+
+
             margin: 2rem 0;
+
+
+
             border-radius: 0 12px 12px 0;
+
+
+
             box-shadow: 0 2px 8px var(--shadow);
+
+
+
         }
+
+
+
         
+
+
+
         .divider {
+
+
+
             height: 2px;
+
+
+
             background: linear-gradient(to right, var(--primary), transparent);
+
+
+
             margin: 2.5rem 0;
+
+
+
             border-radius: 2px;
+
+
+
         }
+
+
+
         
+
+
+
         .section {
+
+
+
             margin-bottom: 2.5rem;
+
+
+
         }
+
+
+
         
+
+
+
         .section-title {
+
+
+
             display: flex;
+
+
+
             align-items: center;
+
+
+
             margin-bottom: 1.5rem;
+
+
+
             color: var(--primary);
+
+
+
         }
+
+
+
         
+
+
+
         .icon {
+
+
+
             display: inline-flex;
+
+
+
             align-items: center;
+
+
+
             justify-content: center;
+
+
+
             width: 32px;
+
+
+
             height: 32px;
+
+
+
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+
+
             color: white;
+
+
+
             border-radius: 50%;
+
+
+
             margin-right: 0.8rem;
+
+
+
             font-size: 1rem;
+
+
+
             box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+
+
+
         }
+
+
+
         
+
+
+
         .project {
+
+
+
             background: rgba(37, 99, 235, 0.03);
+
+
+
             padding: 1.5rem;
+
+
+
             border-radius: 12px;
+
+
+
             margin-bottom: 1.5rem;
+
+
+
             box-shadow: 0 4px 12px var(--shadow);
+
+
+
             transition: transform 0.2s;
+
+
+
         }
+
+
+
         
+
+
+
         .project:hover {
+
+
+
             transform: translateY(-2px);
+
+
+
         }
+
+
+
         
+
+
+
         .project-title {
+
+
+
             color: var(--secondary);
+
+
+
             font-size: 1.3rem;
+
+
+
             margin-bottom: 1rem;
+
+
+
             display: flex;
+
+
+
             align-items: center;
+
+
+
         }
+
+
+
         
+
+
+
         .evidence {
+
+
+
             background: linear-gradient(to right, rgba(37, 99, 235, 0.1), transparent);
+
+
+
             padding: 1.2rem 1.5rem;
+
+
+
             border-radius: 8px;
+
+
+
             margin-top: 1rem;
+
+
+
             border-left: 3px solid var(--primary);
+
+
+
             box-shadow: 0 2px 8px var(--shadow);
+
+
+
         }
+
+
+
         
+
+
+
         .timeline {
+
+
+
             margin: 2rem 0;
+
+
+
         }
+
+
+
         
+
+
+
         .timeline-item {
+
+
+
             display: flex;
+
+
+
             margin-bottom: 1.2rem;
+
+
+
             padding: 1rem;
+
+
+
             background: rgba(37, 99, 235, 0.03);
+
+
+
             border-radius: 8px;
+
+
+
             transition: transform 0.2s;
+
+
+
         }
+
+
+
         
+
+
+
         .timeline-item:hover {
+
+
+
             transform: translateX(4px);
+
+
+
         }
+
+
+
         
+
+
+
         .timeline-date {
+
+
+
             min-width: 180px;
+
+
+
             font-weight: bold;
+
+
+
             color: var(--primary);
+
+
+
         }
+
+
+
         
+
+
+
         .timeline-content {
+
+
+
             flex: 1;
+
+
+
         }
+
+
+
         
+
+
+
         .skills {
+
+
+
             display: flex;
+
+
+
             flex-wrap: wrap;
+
+
+
             gap: 1rem;
+
+
+
             margin-top: 1.2rem;
+
+
+
         }
+
+
+
         
+
+
+
         .skill {
+
+
+
             background: rgba(37, 99, 235, 0.05);
+
+
+
             padding: 1rem 1.5rem;
+
+
+
             border-radius: 12px;
+
+
+
             font-size: 0.95rem;
+
+
+
             box-shadow: 0 2px 4px var(--shadow);
+
+
+
             transition: transform 0.2s;
+
+
+
         }
+
+
+
         
+
+
+
         .skill:hover {
+
+
+
             transform: translateY(-2px);
+
+
+
         }
+
+
+
         
+
+
+
         table {
+
+
+
             width: 100%;
+
+
+
             border-collapse: separate;
+
+
+
             border-spacing: 0;
+
+
+
             margin: 2rem 0;
+
+
+
             background: white;
+
+
+
             border-radius: 12px;
+
+
+
             overflow: hidden;
+
+
+
             box-shadow: 0 4px 12px var(--shadow);
+
+
+
         }
+
+
+
         
+
+
+
         th {
+
+
+
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+
+
             color: white;
+
+
+
             padding: 1.2rem;
+
+
+
             text-align: left;
+
+
+
         }
+
+
+
         
+
+
+
         td {
+
+
+
             padding: 1.2rem;
+
+
+
             border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+
+
+
         }
+
+
+
         
+
+
+
         tr:last-child td {
+
+
+
             border-bottom: none;
+
+
+
         }
+
+
+
         
+
+
+
         tr:hover {
+
+
+
             background-color: rgba(37, 99, 235, 0.02);
+
+
+
         }
+
+
+
         
+
+
+
         a {
+
+
+
             color: var(--primary);
+
+
+
             text-decoration: none;
+
+
+
             transition: all 0.2s;
+
+
+
             border-bottom: 1px dashed var(--primary);
+
+
+
             padding-bottom: 2px;
+
+
+
         }
+
+
+
         
+
+
+
         a:hover {
+
+
+
             color: var(--accent);
+
+
+
             border-bottom-color: var(--accent);
+
+
+
         }
+
+
+
         
+
+
+
         @media (max-width: 768px) {
+
+
+
             .container {
+
+
+
                 padding: 1.5rem;
+
+
+
                 margin: 1rem auto;
+
+
+
             }
+
+
+
             
+
+
+
             header {
+
+
+
                 flex-direction: column-reverse;
+
+
+
             }
+
+
+
             
+
+
+
             .profile-image {
+
+
+
                 justify-content: center;
+
+
+
                 margin-bottom: 1.5rem;
+
+
+
             }
+
+
+
             
+
+
+
             .timeline-item {
+
+
+
                 flex-direction: column;
+
+
+
             }
+
+
+
             
+
+
+
             .timeline-date {
+
+
+
                 margin-bottom: 0.5rem;
+
+
+
             }
+
+
+
             
+
+
+
             table {
+
+
+
                 display: block;
+
+
+
                 overflow-x: auto;
+
+
+
             }
+
+
+
         }
+
+
+
         /* 限制头像尺寸并保持圆形 */
+
+
+
         .profile-photo{
+
+
+
             width:220px;          /* 头像直径，可自行改成 180px、200px 等 */
+
+
+
             height:293px;
+
+
+
             object-fit:cover;     /* 填充同时裁剪，防止变形 */
+
+
+
             box-shadow:0 4px 20px rgba(37,99,235,.25);
+
+
+
         }
+
+
+
+
+
+
 
         /* 保证头像区域不会被拉伸 */
+
+
+
         .profile-image{
+
+
+
             flex:1;
+
+
+
             display:flex;
+
+
+
             justify-content:flex-end;
+
+
+
             align-items:center;
+
+
+
         }
+
+
+
+
+
+
 
         /* 小屏再缩一点，避免撑满屏幕 */
+
+
+
         @media(max-width:768px){
+
+
+
             .profile-photo{
+
+
+
                 width:120px; /* Note: This was 120px for width and height, but your image is not square. Adjust if needed. */
+
+
+
                 height:160px; /* Adjusted height to maintain aspect ratio for profile-image.jpg if it's 220x293 */
+
+
+
             }
+
+
+
         }
+
+
+
+
+
+
 
         /* --- 新增CSS样式 --- */
+
+
+
         .clickable-text {
+
+
+
             color: var(--primary); /* 链接颜色 */
+
+
+
             text-decoration: underline;
+
+
+
             cursor: pointer;
+
+
+
             margin: 0 3px; /* 给链接之间一些间距 */
+
+
+
             transition: color 0.2s;
+
+
+
         }
+
+
+
+
+
+
 
         .clickable-text:hover {
+
+
+
             color: var(--accent); /* 鼠标悬停时的颜色 */
+
+
+
         }
+
+
+
+
+
+
 
         .clickable-text.active { /* 当链接被选中时的样式 */
+
+
+
             font-weight: bold;
+
+
+
             color: #dc3545; /* 例如改成红色 */
+
+
+
             text-decoration: none;
+
+
+
         }
+
+
+
+
+
+
 
         .content-display-area {
+
+
+
             display: none; /* 默认隐藏 */
+
+
+
             margin-top: 15px;
+
+
+
             padding: 15px;
+
+
+
             border: 1px solid #e0e0e0;
+
+
+
             border-radius: 8px;
+
+
+
             background-color: #fdfdfd; /* 略微不同的背景色以区分 */
+
+
+
             box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+
+
+
         }
+
+
+
+
+
+
 
         .content-display-area.active {
+
+
+
             display: block; /* 点击后显示 */
+
+
+
         }
+
+
+
+
+
+
 
         .content-display-area h4 {
+
+
+
             margin-top: 0;
+
+
+
             margin-bottom: 10px;
+
+
+
             color: var(--secondary);
+
+
+
         }
 
+
+
+
+
+
+
         .content-display-area img {
+
+
+
             max-width: 100%; /* 图片宽度不超过其容器 */
+
+
+
             height: auto;
+
+
+
             display: block; /* 让图片独占一行，方便控制间距 */
+
+
+
             margin-bottom: 10px;
+
+
+
             border-radius: 4px;
+
+
+
             border: 1px solid #eee;
+
+
+
         }
+
+
+
         .content-display-area p {
+
+
+
             margin-bottom: 10px;
+
+
+
         }
+
+
+
          /* --- 新增CSS样式结束 --- */
+
+
+
     </style>
-<meta content="杨幸，浙江大学思想政治教育博士研究生。关注AI与思政教育、心理健康和学习实践，参与教育智能体、数字教材与公益AI课程建设。" name="description"/><style>
+<meta content="杨幸，浙江大学博士研究生、AI Vision公众号主理人、数字教材副主编。展示教育智能体、数字教材、AI应用课程、消费AI硬件研究与个人软件作品。" name="description"/><style>
+
+
+
 .site-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 2rem}.site-nav a{padding:.45rem .85rem;background:#eff6ff;border-radius:8px;color:#1e40af;text-decoration:none;font-size:.9rem}
+
+
+
 .update-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}.update-card{border:1px solid #dbeafe;background:linear-gradient(145deg,#f7fbff,#fff);border-radius:14px;padding:1.4rem}.update-card h4{font-size:1.12rem;color:#1e40af;margin:.45rem 0 .8rem}.update-card p{margin:.55rem 0}.update-date,.source-note{font-size:.86rem;color:#52647a}.update-card .source-link{display:inline-block;margin-top:.55rem;color:#1e40af}.update-card.wide{grid-column:1/-1}.course-list{padding-left:1.25rem;margin-top:.7rem}.course-list li{margin:.45rem 0}.site-footer{margin-top:2.5rem;border-top:1px solid #dbeafe;padding-top:1rem;font-size:.85rem;color:#64748b}.media-scroll{overflow-x:auto}button.clickable-text{font:inherit;background:none;border:0;cursor:pointer;padding:.2rem;color:#2563eb}a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:4px}.material-image{object-fit:contain!important;background:#f4f7fb}.profile-photo{object-fit:cover}section[id],div[id]{scroll-margin-top:1rem}
+
+
+
 @media(max-width:640px){.update-grid{grid-template-columns:1fr}.container{padding:1.25rem!important;margin:.5rem auto!important}.update-card{padding:1.1rem}.materials-grid{grid-template-columns:minmax(0,1fr)!important}.timeline-item{flex-direction:column}.timeline-date{margin-bottom:.4rem}.site-nav a{padding:.4rem .65rem}}
+
+
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.project:hover,.material-card:hover,.tag:hover{transform:none!important}}
-</style><style>.roles ul{list-style:none}.news-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0}.news-gallery figure{margin:0;border:1px solid #dbeafe;border-radius:12px;overflow:hidden;background:#fff}.news-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.news-gallery figcaption{padding:1rem;font-size:.92rem}.news-gallery small{display:block;color:#64748b;margin-top:.5rem}.news-gallery a{color:#1e40af}.mentor{font-style:normal}.profile-photo{max-height:240px!important;width:180px!important}.site-nav a{border-bottom:0}@media(max-width:640px){.news-gallery{grid-template-columns:1fr}.profile-photo{width:150px!important;max-height:200px!important}}</style><link rel="stylesheet" href="liquid-glass.css"/><script src="liquid-glass.js" defer></script></head>
+
+
+
+</style><style>.roles ul{list-style:none}.news-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0}.news-gallery figure{margin:0;border:1px solid #dbeafe;border-radius:12px;overflow:hidden;background:#fff}.news-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.news-gallery figcaption{padding:1rem;font-size:.92rem}.news-gallery small{display:block;color:#64748b;margin-top:.5rem}.news-gallery a{color:#1e40af}.mentor{font-style:normal}.profile-photo{max-height:240px!important;width:180px!important}.site-nav a{border-bottom:0}@media(max-width:640px){.news-gallery{grid-template-columns:1fr}.profile-photo{width:150px!important;max-height:200px!important}}</style><link href="liquid-glass.css" rel="stylesheet"/><script defer="" src="liquid-glass.js"></script><link href="portfolio-202611.css" rel="stylesheet"/><link href="portfolio-refined.css" rel="stylesheet"/><link href="product-media.css" rel="stylesheet"/></head>
 <body>
-<a class="skip-link" href="#recent">跳到作品与成果</a><div class="container"><div class="masthead"><a class="brand" href="#"><i aria-hidden="true"></i>Nicola.</a><span class="masthead-label">AI · EDUCATION · HUMAN CONNECTION</span><div class="masthead-links"><a href="https://nicolazinx.github.io/academicprofile/" target="_blank" rel="noopener noreferrer">学术简历 ↗</a><button class="effects-toggle" type="button" aria-pressed="true">✦ 光效已开启</button></div></div>
-<header>
+<a class="skip-link" href="#recent">跳到作品与成果</a><div class="container"><div class="masthead"><a class="brand" href="#"><i aria-hidden="true"></i>Nicola.</a><span class="masthead-label">AI · EDUCATION · HUMAN CONNECTION</span><div class="masthead-links"><a href="../academicprofile/index.html" rel="noopener noreferrer" target="_blank">学术简历 </a><button aria-pressed="true" class="effects-toggle" type="button">✦ 光效已开启</button></div></div><nav aria-label="页面导航" class="site-nav"><a href="#product-demos">产品演示</a><a href="#portfolio">产品与成果</a><a href="#recent">代表成果</a><a href="#teaching">课程与分享</a><a href="news-media/index.html">新闻与成果</a><a href="#contact">合作联系</a></nav>
+<header id="about">
 <div class="profile-info">
-<p class="eyebrow">RESEARCHER / EDUCATOR / BUILDER</p><h1>杨幸<span>Nicola</span></h1><p class="hero-statement">在教育与技术之间，<br/>把想法做成真实的作品。</p>
+<p class="eyebrow">AI EDUCATION · PRODUCTS · HARDWARE</p><h1>杨幸<span>Nicola</span></h1><p class="hero-statement">把教育问题，<br/>做成可用的 AI 产品。</p>
 <h2>浙江大学马克思主义学院 博士研究生</h2>
-<div class="tag-container">
-<div class="tag">心理学本硕</div>
-<div class="tag">思想政治教育专业博士在读</div>
+<div class="tag-container"><div class="tag">AI Vision 公众号主理人</div><div class="tag">数字教材副主编</div><div class="tag">AI 应用课程策划与主讲</div></div>
+<div class="mentor">心理学本硕 · 思想政治教育博士在读 · 导师：马建青教授</div><div class="hero-actions"><a href="#product-demos">观看产品演示</a><a download="" href="杨幸_AI与产品实践简历_20261128.pdf">下载 AI 简历 <span aria-hidden="true"></span></a><a class="hero-news" href="news-media/index.html">新闻与成果 <span aria-hidden="true"></span></a></div>
 </div>
-<div class="mentor">导师：马建青教授</div><div class="hero-actions"><a href="#projects">探索我的作品 <span aria-hidden="true">↘</span></a><a href="#teaching">走进课堂 <span aria-hidden="true">↗</span></a></div>
+<div class="profile-image"><img alt="杨幸个人照片" class="profile-photo" src="assets-20261128/portrait-white.jpg"/>
 </div>
-<div class="profile-image"><img alt="杨幸个人照片" class="profile-photo" src="profile-image.jpg"/>
-</div>
-</header><nav aria-label="页面导航" class="site-nav"><a href="#recent">近期成果</a><a href="#teaching">课程与教学</a><a href="#textbook">数字教材</a><a href="#projects">教育智能体</a><a href="#history">发展历程</a><a href="#reports">公开报道与历史资料</a><a href="https://nicolazinx.github.io/academicprofile/" rel="noopener noreferrer" target="_blank">学术简历 ↗</a></nav>
-<div class="roles"><strong>个人简介</strong><ul><li>《大学生心理健康教程》数字教材副主编，参与教材AI交互、心理测评与数字资源开发。</li><li>马建青教授团队“AI思政课一点通”“AI心理一点通”核心开发成员。</li><li>策划并主讲公益AI应用课程，开展面向非计算机专业学习者的AI实操教学与课程开发。</li></ul></div>
-<div class="summary">心理学本硕，浙江大学马克思主义学院思想政治教育博士研究生。研究与实践聚焦思想政治教育、心理健康与人工智能的交叉应用，围绕真实教学问题开展智能体设计、知识库建设、数字教材开发和AI素养教育，推动学习者从理解工具走向完成自己的作品。</div><section class="section" id="recent"><div class="section-title"><span class="icon">✦</span><h3>近期成果</h3></div><div class="update-grid">
-<article class="update-card"><div class="update-date">2026 · 08</div><h4>“AI思政课一点通”入选优秀推广作品公示名单</h4><p>团队作品入选第八届全国高校网络教育优秀作品推选展示活动“AI+思政”类优秀推广作品公示名单。</p><p class="source-note">作品作者：马建青、杨幸、孙叶飞、奚佳梦。教育部思想政治工作司于2026年8月31日公示。</p><a class="source-link" href="https://www.moe.gov.cn/jyb_xxgk/s5743/s5745/202608/t20260831_1448330.html" rel="noopener noreferrer" target="_blank">查看教育部公示 ↗</a></article>
-<article class="update-card"><div class="update-date">2026 · 04—06</div><h4>公益AI应用课：让跨学科学习者做出作品</h4><p>担任浙江大学学生求是调研队首期“AI技术应用实操精品课程”总策划，并主讲AI游戏开发。课程历时五周，设置七讲，邀请八位主讲老师，覆盖学员逾百人。</p><p>围绕AI硬件、科研可视化、智能体与应用开发，把学习落实为游戏Demo、AI助手和App原型。</p><a class="source-link" href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank">阅读课程公开回顾 ↗</a></article>
-<article class="update-card"><div class="update-date">2025 · 11—12</div><h4>全球校园人工智能算法精英大赛</h4><p>团队获2025年第七届全球校园人工智能算法精英大赛全国总决赛二等奖、浙江赛区一等奖。</p><p class="source-note">赛道：算法创新赛“AI+应用创新—新文科”。参赛成员：杨幸、申良旭、马天行。</p></article><article class="update-card"><div class="update-date">2026 · 07</div><h4>课程实践进入图书馆教学展示</h4><p>2026年7月，浙江大学图书馆向教育部高教司朱瑞副司长作“AI技术应用实操精品课程”介绍展示。课程从学生社团实践延伸到图书馆X-Lab协作，探索面向多学科学生的AI通识教育。</p></article>
-</div></section><section class="section" id="teaching"><div class="section-title"><span class="icon">◈</span><h3>课程与教学实践</h3></div><div class="update-grid">
-<article class="update-card"><div class="update-date">公益教学 · 浙江大学学生求是调研队</div><h4>从零基础使用到自主创造</h4><p>面向非计算机专业学习者，将AI应用拆解为可跟随、可操作、可交付的课堂任务。</p><ul class="course-list"><li>AI游戏开发：从创意构思到可运行Demo。</li><li>个人助手搭建：知识库组织、需求描述与应用构建。</li><li>VibeCoding工作坊：组队完成App原型与展示。</li></ul><a class="source-link" href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank">课程内容与教学现场 ↗</a></article>
-<article class="update-card"><div class="update-date">课程合作 · 皓石教育 / 假日小队</div><h4>与假日小队AI研学学院合作开发课程</h4><p>合作开发S01“AI游戏开发”、S02“AI应用开发”等课程，将需求梳理、创意设计、原型制作与演示表达串联起来，形成面向不同学习基础的实操内容。</p><p class="source-note">课程介绍聚焦教学内容；具体开课安排以各项目当期通知为准。</p><p><a class="source-link" href="https://c.xiumius.cn/board/v5/6iohK/692311707?share_depth=1" rel="noopener noreferrer" target="_blank">OPC游戏制作人 · 课程介绍 ↗</a><br/><a class="source-link" href="https://b.xiumius.cn/board/v5/6iohK/697554326?share_depth=1" rel="noopener noreferrer" target="_blank">OPC软件制作人 · 课程介绍 ↗</a></p></article>
-<article class="update-card wide"><div class="update-date">高校讲座 · 浙江大学国际学生</div><h4>国际学生数智素养教育系列讲座</h4><p>2025年5月23日，面向汉语言专业《毕业论文写作指导》参课学生分享生成式AI工具的有效运用与伦理考量；10月17日，与团队围绕“生成式AI实践”开展可视化教学，帮助学生将古代经典的理解转化为图像、视频和音乐表达。</p><p><a class="source-link" href="https://mp.weixin.qq.com/s/cR1i8vBdYPNEGQM87DBpQw" rel="noopener noreferrer" target="_blank">与AI共舞，引领智慧写作 ↗</a> · <a class="source-link" href="https://mp.weixin.qq.com/s/WuCjND7ebe1miiSlm7VWew" rel="noopener noreferrer" target="_blank">古今联通，生动可视 ↗</a></p></article></div><div class="news-gallery">
-<figure><a href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank"><img alt="杨幸在AI游戏开发公益课程现场授课" loading="lazy" src="assets-2026/public-ai-game-class-20260508.jpg"/></a><figcaption>AI游戏开发公益课 · 2026年5月8日<small>图片来源：彩虹人生公开报道；摄影：黄奕文。</small></figcaption></figure>
-<figure><a href="https://mp.weixin.qq.com/s/cR1i8vBdYPNEGQM87DBpQw" rel="noopener noreferrer" target="_blank"><img alt="杨幸面向国际学生讲解AI学术写作" loading="lazy" src="assets-2026/international-ai-writing-20250523.jpg"/></a><figcaption>国际学生AI写作讲座 · 2025年5月23日<small>图片来源：留学浙大公开报道，教学中心供图。</small></figcaption></figure>
-<figure><a href="https://mp.weixin.qq.com/s/WuCjND7ebe1miiSlm7VWew" rel="noopener noreferrer" target="_blank"><img alt="国际学生生成式AI实践系列讲座现场" loading="lazy" src="assets-2026/international-ai-visual-20251017.png"/></a><figcaption>国际学生AI可视化实践 · 2025年10月17日<small>图片来源：留学浙大公开报道；图文：陈敏。</small></figcaption></figure>
-</div></section>
-<div class="divider"></div>
+</header><section class="section product-demos" id="product-demos"><div class="section-title"><h3>先看产品如何工作</h3></div><p class="section-intro">教育智能体与心理成长支持，从专业知识到真实应用。</p><div class="demo-grid"><article class="demo-card" id="demo-sizheng"><video aria-label="浙大·AI思政课一点通产品介绍视频" controls="" id="video-sizheng" playsinline="" poster="assets-202611-update/sizheng-poster.jpg" preload="metadata"><source src="assets-202611-update/sizheng-web.mp4" type="video/mp4"/>你的浏览器不支持视频播放，可<a href="assets-202611-update/sizheng-web.mp4">打开产品视频</a>。</video><div class="demo-copy"><p class="demo-meta">产品介绍视频 · 01:49</p><h4>浙大·AI思政课一点通</h4><p class="demo-subtitle">思政课专用 AI 学习助手</p><p>参与团队研发与应用，围绕课程知识、观点辨析和材料研读，探索面向思政课堂的智能支持。</p><div class="demo-links"><a href="https://sizheng.zju-course.cn/" rel="noopener noreferrer" target="_blank">访问产品</a><button data-caption="浙大·AI思政课一点通产品海报" data-image="assets-202611-update/sizheng-poster.jpg" type="button">查看产品海报</button></div></div></article><article class="demo-card" id="demo-psychology"><video aria-label="浙大·AI心理一点通产品介绍视频" controls="" id="video-psychology" playsinline="" poster="assets-202611-update/psychology-poster.jpg" preload="metadata"><source src="assets-202611-update/psychology-web.mp4" type="video/mp4"/>你的浏览器不支持视频播放，可<a href="assets-202611-update/psychology-web.mp4">打开产品视频</a>。</video><div class="demo-copy"><p class="demo-meta">产品介绍视频 · 05:16</p><h4>浙大·AI心理一点通</h4><p class="demo-subtitle">大学生心理成长支持</p><p>参与设计与开发，结合心理健康教材与焦点解决方法，支持大学生梳理困扰、发现资源和形成行动。</p><div class="demo-links"><a href="https://xinli.zju-course.cn/" rel="noopener noreferrer" target="_blank">访问产品</a><button data-caption="浙大·AI心理一点通产品海报" data-image="assets-202611-update/psychology-poster.jpg" type="button">查看产品海报</button></div></div></article></div></section>
+<section class="section portfolio-section" id="portfolio"><div class="section-title"><h3>产品与成果</h3></div><p class="section-intro">用产品界面、教学现场与成果材料，呈现研发与实践。</p><div aria-label="按作品方向筛选" class="work-filters" role="group"><button aria-pressed="true" data-filter="all" type="button">全部</button><button aria-pressed="false" data-filter="product" type="button">产品与开发</button><button aria-pressed="false" data-filter="research" type="button">硬件与机器人</button><button aria-pressed="false" data-filter="teaching" type="button">课程与教学</button></div><p aria-live="polite" class="filter-status">显示全部 6 项作品与实践</p><div class="work-grid"><article class="work-card" data-category="product"><a class="work-image real-work-image" href="#projects"><img alt="思政课一点通 · 产品界面" loading="lazy" src="assets-202611-update/sizheng-interface.png"/></a><div class="work-copy"><p class="work-kicker">产品界面</p><h4><a href="#projects">思政课一点通</a></h4><p class="work-role">团队核心开发成员</p><p>知识问答、课程导学、观点辨析与材料研读。</p><a class="work-more" href="#projects">查看作品详情</a></div></article><article class="work-card" data-category="product"><a class="work-image real-work-image" href="#projects"><img alt="心理一点通 · 产品海报" loading="lazy" src="assets-202611-update/psychology-poster.jpg"/></a><div class="work-copy"><p class="work-kicker">产品海报</p><h4><a href="#projects">心理一点通</a></h4><p class="work-role">参与设计与开发</p><p>专业教材与焦点解决方法相结合的心理成长支持。</p><a class="work-more" href="#projects">查看作品详情</a></div></article><article class="work-card" data-category="product"><a class="work-image real-work-image" href="#textbook"><img alt="大学生心理健康教程 · 数字教材" loading="lazy" src="数字教材封面.png"/></a><div class="work-copy"><p class="work-kicker">数字教材</p><h4><a href="#textbook">大学生心理健康教程</a></h4><p class="work-role">数字教材副主编</p><p>AI助教、心理测验、知识图谱与互动学习资源。</p><a class="work-more" href="#textbook">查看作品详情</a></div></article><article class="work-card" data-category="teaching"><a class="work-image real-work-image" href="#teaching"><img alt="AI应用实操课程 · 真实课堂" loading="lazy" src="assets-2026/public-ai-game-class-20260508.jpg"/></a><div class="work-copy"><p class="work-kicker">真实课堂</p><h4><a href="#teaching">AI应用实操课程</a></h4><p class="work-role">课程总策划 · AI游戏开发主讲</p><p>把游戏、助手与应用原型变成学习者可完成的课堂作品。</p><a class="work-more" href="#teaching">查看作品详情</a></div></article><article class="work-card" data-category="product"><a class="work-image real-work-image" href="#ip"><img alt="多模块协同智能问答处理系统软件著作权登记证书" loading="lazy" src="assets-202611/software-copyright.jpg"/></a><div class="work-copy"><p class="work-kicker">已授权 / 已登记</p><h4><a href="#ip">发明专利与软件著作权</a></h4><p class="work-role">第一发明人 · 软件著作权人</p><p>多模块协同AI问答方法与系统的技术成果。</p><a class="work-more" href="#ip">查看作品详情</a></div></article><article class="work-card" data-category="research"><a class="work-image real-work-image" href="#robotics"><img alt="机器人与人机交互 · 跨学科实践" loading="lazy" src="入围强鹰2025机器人班.png"/></a><div class="work-copy"><p class="work-kicker">跨学科实践</p><h4><a href="#robotics">机器人与人机交互</a></h4><p class="work-role">2025年入围强鹰机器人班</p><p>从心理学、教育与使用情境出发，参与机器人方向交流。</p><a class="work-more" href="#robotics">查看作品详情</a></div></article></div></section><section class="section" id="vision"><div class="section-title"><h3>AI Vision · 硬件与产业观察</h3></div><div class="vision-feature"><div><p class="eyebrow">HARDWARE INSIGHTS · EDITORIAL PRACTICE</p><h4>理解一件产品，<br/>从它进入生活的那一刻开始。</h4><p>担任 AI Vision 公众号主理人，围绕智能穿戴、陪伴机器人、家庭 AI 设备与辅助技术开展持续研究。参与选题策划、资料核验、报道写作与内容迭代，关注产品的技术路径、使用方式和实际价值。</p><p class="vision-topics">智能穿戴 / 家庭与陪伴机器人 / AI 健康设备 / 人机交互</p></div><div class="vision-workflow"><div><span>01</span><strong>发现</strong><p>跟踪产品发布、团队动态与新需求。</p></div><div><span>02</span><strong>查证</strong><p>回到官网、论文、产品材料与公开报道。</p></div><div><span>03</span><strong>解释</strong><p>把复杂机制转化为读者能理解的产品判断。</p></div></div></div><div class="article-links"><a href="https://mp.weixin.qq.com/s/lDeNmXCZ_n_AYPpOVWDsBw" rel="noopener noreferrer" target="_blank"><span>睡眠与日常生活</span><h4>AI 床头灯：从唤醒功能到生活节律</h4><p>Moonlex 产品与创业团队报道</p><b aria-hidden="true"></b></a><a href="https://mp.weixin.qq.com/s?__biz=MjM5OTY3MTA5Mg==&amp;mid=2257486318&amp;idx=1&amp;sn=85b9ed6ba919ccb9e3f2ae6e19297374&amp;scene=21#wechat_redirect" rel="noopener noreferrer" target="_blank"><span>辅助技术与可及性</span><h4>AI 手环：让社交信息转化为触觉</h4><p>HapWare ALEYE 产品与融资报道</p><b aria-hidden="true"></b></a></div></section><section class="section" id="recent"><div class="section-title"><h3>代表成果</h3></div><div class="update-grid"><article class="update-card visual-achievement"><button aria-label="放大查看校园AI创新应用大赛现场" class="achievement-image" data-caption="浙江大学校园AI创新应用大赛 · 项目展示现场" data-image="assets-20261128/campus-ai-competition.jpg" type="button"><img alt="浙江大学校园AI创新应用大赛项目展示现场" loading="lazy" src="assets-20261128/campus-ai-competition.jpg"/></button><div class="achievement-copy"><div class="update-date">2026 · 11</div><h4>校园AI创新应用大赛教师组二等奖</h4><p>“浙大·AI思政课一点通”获浙江大学校园AI创新应用大赛教师组二等奖。项目负责人马建青；杨幸参与团队研发与应用。</p><a class="source-link" href="#demo-sizheng">查看产品演示</a></div></article><article class="update-card visual-achievement"><button aria-label="放大查看：全国高校网络教育优秀推广作品" class="achievement-image" data-caption="全国高校网络教育优秀推广作品" data-image="assets-202611-update/moe-listed-work.png" type="button"><img alt="全国高校网络教育优秀推广作品" loading="lazy" src="assets-202611-update/moe-listed-work.png"/></button><div class="achievement-copy"><div class="update-date">2026 · 08</div><h4>全国高校网络教育优秀推广作品</h4><p>团队作品“AI思政课一点通”入选教育部公示的第八届全国高校网络教育优秀作品推选展示活动“AI+思政”类优秀推广作品名单。</p><a class="source-link" href="https://www.moe.gov.cn/jyb_xxgk/s5743/s5745/202608/t20260831_1448330.html" rel="noopener noreferrer" target="_blank">查看教育部公示</a></div></article><article class="update-card visual-achievement"><button aria-label="放大查看：AI赋能教育教学改革优秀案例一等奖" class="achievement-image" data-caption="AI赋能教育教学改革优秀案例一等奖" data-image="assets-202611-update/education-award.png" type="button"><img alt="AI赋能教育教学改革优秀案例一等奖" loading="lazy" src="assets-202611-update/education-award.png"/></button><div class="achievement-copy"><div class="update-date">2025年度 · 2026年1月签发</div><h4>AI赋能教育教学改革优秀案例一等奖</h4><p>《“AI思政课一点通”智能体赋能思政课教学的探索》获浙江省高等教育学会智能教育分会优秀案例一等奖；作者马建青、叶飞、杨幸、奚佳梦。</p><a class="source-link" href="news-media/assets/education-award.pdf" rel="noopener noreferrer" target="_blank">查看获奖证书</a></div></article><article class="update-card visual-achievement"><button aria-label="放大查看：全球校园人工智能算法精英大赛" class="achievement-image" data-caption="全球校园人工智能算法精英大赛" data-image="assets-202611-update/aic-national-award.png" type="button"><img alt="全球校园人工智能算法精英大赛" loading="lazy" src="assets-202611-update/aic-national-award.png"/></button><div class="achievement-copy"><div class="update-date">2025 · 11—12</div><h4>全球校园人工智能算法精英大赛</h4><p>团队获第七届大赛全国总决赛二等奖、浙江赛区一等奖；参赛选手杨幸、申良旭、马天行。</p><a class="source-link" href="news-media/assets/aic-national.pdf" rel="noopener noreferrer" target="_blank">查看国赛证书</a></div></article></div><a class="section-next" href="news-media/index.html">按时间查看新闻、作品与分享 <span></span></a></section><section class="section" id="ip"><div class="section-title"><h3>知识产权与技术成果</h3></div><div class="ip-grid"><article class="ip-card"><span class="status-pill">软件著作权 · 已登记</span><h4>多模块协同智能问答处理系统 V1.0</h4><dl><div><dt>著作权人</dt><dd>杨幸</dd></div><div><dt>登记号</dt><dd>2025SR1741164</dd></div><div><dt>登记日期</dt><dd>2025年9月10日</dd></div></dl><button class="zoom-button" data-caption="多模块协同智能问答处理系统V1.0 · 软件著作权登记证书" data-image="assets-202611/software-copyright.jpg" type="button">查看登记证书</button></article><article class="ip-card"><span class="status-pill">发明专利 · 已授权</span><h4>基于用户意图识别与多模块协同的 AI 问答方法及系统</h4><dl><div><dt>第一发明人</dt><dd>杨幸</dd></div><div><dt>共同发明人</dt><dd>魏可为、王植涛</dd></div><div><dt>专利权人</dt><dd>浙江大学</dd></div><div><dt>专利号</dt><dd>ZL 2025 1 1887469.6</dd></div><div><dt>授权公告号</dt><dd>CN121327099B</dd></div><div><dt>授权公告日</dt><dd>2026年11月20日</dd></div></dl><p class="source-note">已取得发明专利证书。</p></article></div></section><section class="section" id="teaching"><div class="section-title"><h3>课程与教学实践</h3></div><div class="update-grid">
+<article class="update-card"><div class="update-date">公益教学 · 浙江大学学生求是调研队</div><h4>从零基础使用到自主创造</h4><p>面向非计算机专业学习者，将AI应用拆解为可跟随、可操作、可交付的课堂任务。</p><ul class="course-list"><li>AI游戏开发：从创意构思到可运行Demo。</li><li>个人助手搭建：知识库组织、需求描述与应用构建。</li><li>VibeCoding工作坊：组队完成App原型与展示。</li></ul><a class="source-link" href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank">课程内容与教学现场 </a></article>
+<article class="update-card"><div class="update-date">校外课程开发</div><h4>AI游戏与AI应用开发课程</h4><p>合作开发S01“AI游戏开发”、S02“AI应用开发”等课程，将需求梳理、创意设计、原型制作与演示表达串联起来，形成面向不同学习基础的实操内容。</p><p><a class="source-link" href="https://c.xiumius.cn/board/v5/6iohK/692311707?share_depth=1" rel="noopener noreferrer" target="_blank">OPC游戏制作人 · 课程介绍 </a><br/><a class="source-link" href="https://b.xiumius.cn/board/v5/6iohK/697554326?share_depth=1" rel="noopener noreferrer" target="_blank">OPC软件制作人 · 课程介绍 </a></p></article>
+<article class="update-card wide"><div class="update-date">高校讲座 · 浙江大学国际学生</div><h4>国际学生数智素养教育系列讲座</h4><p>2025年5月23日，面向汉语言专业《毕业论文写作指导》参课学生分享生成式AI工具的有效运用与伦理考量；10月17日，与团队围绕“生成式AI实践”开展可视化教学，帮助学生将古代经典的理解转化为图像、视频和音乐表达。</p><p><a class="source-link" href="https://mp.weixin.qq.com/s/cR1i8vBdYPNEGQM87DBpQw" rel="noopener noreferrer" target="_blank">与AI共舞，引领智慧写作 </a> · <a class="source-link" href="https://mp.weixin.qq.com/s/WuCjND7ebe1miiSlm7VWew" rel="noopener noreferrer" target="_blank">古今联通，生动可视 </a></p></article></div><div class="news-gallery">
+<figure><a href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank"><img alt="杨幸在AI游戏开发公益课程现场授课" loading="lazy" src="assets-2026/public-ai-game-class-20260508.jpg"/></a><figcaption>AI游戏开发公益课 · 2026年5月8日<small>图片来源：彩虹人生公开报道；摄影：黄奕文。</small></figcaption><button class="gallery-zoom" data-caption="AI游戏开发公益课 · 2026年5月8日 图片来源：彩虹人生公开报道；摄影：黄奕文。" data-image="assets-2026/public-ai-game-class-20260508.jpg" type="button">放大照片 </button></figure>
+<figure><a href="https://mp.weixin.qq.com/s/cR1i8vBdYPNEGQM87DBpQw" rel="noopener noreferrer" target="_blank"><img alt="杨幸面向国际学生讲解AI学术写作" loading="lazy" src="assets-2026/international-ai-writing-20250523.jpg"/></a><figcaption>国际学生AI写作讲座 · 2025年5月23日<small>图片来源：留学浙大公开报道，教学中心供图。</small></figcaption><button class="gallery-zoom" data-caption="国际学生AI写作讲座 · 2025年5月23日 图片来源：留学浙大公开报道，教学中心供图。" data-image="assets-2026/international-ai-writing-20250523.jpg" type="button">放大照片 </button></figure>
+<figure><a href="https://mp.weixin.qq.com/s/WuCjND7ebe1miiSlm7VWew" rel="noopener noreferrer" target="_blank"><img alt="国际学生生成式AI实践系列讲座现场" loading="lazy" src="assets-2026/international-ai-visual-20251017.png"/></a><figcaption>国际学生AI可视化实践 · 2025年10月17日<small>图片来源：留学浙大公开报道；图文：陈敏。</small></figcaption><button class="gallery-zoom" data-caption="国际学生AI可视化实践 · 2025年10月17日 图片来源：留学浙大公开报道；图文：陈敏。" data-image="assets-2026/international-ai-visual-20251017.png" type="button">放大照片 </button></figure>
+</div><h4 class="gallery-subtitle">最新分享与教学现场</h4><div class="news-gallery new-gallery"><figure><button class="image-open" data-caption="Evidence-Oriented Agent · 人文社科研究中的证据链、知识库与智能体协作" data-image="assets-20261128/agent-talk.jpg" type="button"><img alt="Evidence-Oriented Agent" loading="lazy" src="assets-20261128/agent-talk.jpg"/></button><figcaption><strong>Evidence-Oriented Agent</strong><small>人文社科研究中的证据链、知识库与智能体协作</small></figcaption></figure><figure><button class="image-open" data-caption="启真问学 · 2026年9月19日 · 生成式AI与人文社科研究实践分享" data-image="assets-20261128/qizhen-talk.jpg" type="button"><img alt="启真问学 · 2026年9月19日" loading="lazy" src="assets-20261128/qizhen-talk.jpg"/></button><figcaption><strong>启真问学 · 2026年9月19日</strong><small>生成式AI与人文社科研究实践分享</small></figcaption></figure><figure><button class="image-open" data-caption="AI研学课程 · 现场指导 · 从需求讨论到完成自己的应用作品" data-image="assets-202611/ai-workshop.jpg" type="button"><img alt="AI研学课程 · 现场指导" loading="lazy" src="assets-202611/ai-workshop.jpg"/></button><figcaption><strong>AI研学课程 · 现场指导</strong><small>从需求讨论到完成自己的应用作品</small></figcaption></figure></div><div class="field-feature"><button class="image-open" data-caption="湖州城市黑客松 · 现场交流" data-image="assets-20261128/intercity-exchange.jpg" type="button"><img alt="湖州城市黑客松现场交流" loading="lazy" src="assets-20261128/intercity-exchange.jpg"/></button><div><h4>湖州城市黑客松</h4><p>与参赛者围绕应用作品开展现场交流。</p><a href="https://zju-course.cn/ai-education/" rel="noopener" target="_blank">查看完整课程与教学成果</a></div></div></section>
 <div class="section" id="textbook">
 <div class="section-title">
-<span class="icon">📘</span>
 <h3>数字教材与学习资源</h3>
 </div>
 <p>担任《大学生心理健康教程》数字教材副主编，承担AI交互、心理测评、互动小游戏、数字人和AIGC教学资源等内容开发，参与数字教材迭代及资源建设。关注教材内容与学生使用体验之间的衔接，让知识学习、情境练习和自我反思形成连续的学习过程。</p>
 <div class="evidence">
-<span class="icon">🔹</span> <strong>点击查看详情：</strong>
-<button aria-controls="s1-jiaocai-fengmian" aria-expanded="false" class="clickable-text" data-target="s1-jiaocai-fengmian" type="button">教材封面</button> + 
-                <button aria-controls="s1-ai-jietu" aria-expanded="false" class="clickable-text" data-target="s1-ai-jietu" type="button">AI助教🤖</button> + 
-    <button aria-controls="s1-zhishitupu-jietu" aria-expanded="false" class="clickable-text" data-target="s1-zhishitupu-jietu" type="button">知识图谱</button> + 
-
-                <button aria-controls="s1-aigc-shipin" aria-expanded="false" class="clickable-text" data-target="s1-aigc-shipin" type="button">AIGC正念引导视频片段</button> + 
-                <button aria-controls="s1-jiaocai-zhanshi" aria-expanded="false" class="clickable-text" data-target="s1-jiaocai-zhanshi" type="button">教材2分钟展示视频</button>
+<span class="icon">🔹</span> <strong>作品内容</strong>
+<button aria-controls="s1-jiaocai-fengmian" aria-expanded="false" class="clickable-text" data-target="s1-jiaocai-fengmian" type="button">教材封面</button> <button aria-controls="s1-ai-jietu" aria-expanded="false" class="clickable-text" data-target="s1-ai-jietu" type="button">AI助教🤖</button> <button aria-controls="s1-zhishitupu-jietu" aria-expanded="false" class="clickable-text" data-target="s1-zhishitupu-jietu" type="button">知识图谱</button> <button aria-controls="s1-aigc-shipin" aria-expanded="false" class="clickable-text" data-target="s1-aigc-shipin" type="button">AIGC正念引导视频片段</button> <button aria-controls="s1-jiaocai-zhanshi" aria-expanded="false" class="clickable-text" data-target="s1-jiaocai-zhanshi" type="button">教材2分钟展示视频</button>
 </div>
 <!-- 内容展示区域 for 主要成果与职责担当 -->
 <div class="content-display-area" id="s1-jiaocai-fengmian">
@@ -466,8 +1672,8 @@
 </div>
 <div class="content-display-area" id="s1-ai-jietu">
 <h4>AI助教功能</h4>
-<p><em> `<video controls="" height="240" src="AIpsy_aigc_video.mp4" width="320"></video>`</em></p>
-<p><em>注：此视频为数字教材·AI助教功能·实际使用情况录屏</em></p>
+<p><em><video controls="" height="240" src="AIpsy_aigc_video.mp4" width="320"></video></em></p>
+<p>数字教材 AI 助教 · 实际使用录屏</p>
 </div>
 <div class="content-display-area" id="s1-zhishitupu-jietu">
 <h4>知识图谱</h4>
@@ -484,23 +1690,19 @@
 <p><em>点击查看 <a href="https://zjupsyebook.godaddysites.com/" rel="noopener noreferrer" target="_blank">2min介绍视频</a> </em></p>
 </div>
 </div>
-<div class="divider"></div>
 <div class="section" id="projects">
 <div class="section-title">
-<span class="icon">🔧</span>
 <h3>教育智能体与应用实践</h3>
 </div>
 <div class="project">
 <div class="project-title">
 <span class="icon">🔹</span>
 <h4>《浙大·AI思政课一点通》</h4>
-</div>
+</div><p class="verified-award">2026年，“浙大·AI思政课一点通”获浙江大学校园AI创新应用大赛教师组二等奖，项目负责人马建青。</p>
 <p>作为马建青教授团队核心开发成员，参与“AI思政课一点通”研发与应用。项目于2024年9月公开上线并公益开放，围绕思政课知识问答、教学辅助、价值观对话等场景迭代，已在浙江大学等高校开展应用，入选浙江大学“AI for Education”教学研究重点项目及人工智能教育应用案例。2026年，团队作品入选全国高校网络教育优秀作品推选展示活动“AI+思政”类优秀推广作品公示名单。</p>
 <div class="evidence">
-<span class="icon">🔹</span> <strong>点击查看详情：</strong>
-<button aria-controls="s2-shijianzhou" aria-expanded="false" class="clickable-text" data-target="s2-shijianzhou" type="button">开发时间轴图</button>、
-                    <button aria-controls="s2-haibao" aria-expanded="false" class="clickable-text" data-target="s2-haibao" type="button">项目主海报</button>、
-                    <button aria-controls="s2-erweima" aria-expanded="false" class="clickable-text" data-target="s2-erweima" type="button">双二维码页（产品入口码、功能说明码）</button>
+<span class="icon">🔹</span> <strong>作品内容</strong>
+<button aria-controls="s2-shijianzhou" aria-expanded="false" class="clickable-text" data-target="s2-shijianzhou" type="button">开发时间轴图</button> <button aria-controls="s2-haibao" aria-expanded="false" class="clickable-text" data-target="s2-haibao" type="button">项目主海报</button> <button aria-controls="s2-erweima" aria-expanded="false" class="clickable-text" data-target="s2-erweima" type="button">双二维码页（产品入口码、功能说明码）</button>
 </div>
 <!-- 内容展示区域 for 《浙大·AI思政课一点通》 -->
 <div class="content-display-area" id="s2-shijianzhou">
@@ -509,8 +1711,8 @@
 </div>
 <div class="content-display-area" id="s2-haibao">
 <h4>项目主海报</h4>
-<img alt="浙大·AI思政课一点通主海报" loading="lazy" src="浙大·AI思政课一点通主海报.png"/>
-<p><em>注：杨幸：担任马建青教授团队系列项目·技术骨干</em></p>
+<img alt="浙大·AI思政课一点通主海报" loading="lazy" src="assets-202611-update/sizheng-poster.jpg"/>
+<p>杨幸担任马建青教授团队系列项目技术骨干。</p>
 </div>
 <div class="content-display-area" id="s2-erweima">
 <h4>双二维码页</h4>
@@ -529,10 +1731,8 @@
 </div>
 <p>参与“AI心理一点通”设计与开发，围绕心理健康知识、共情对话与支持性交流构建教育智能体，探索知识库、多轮对话、用户意图识别与焦点解决短期治疗（SFBT）对话策略的结合，并在百度、浙大先生等平台开展部署。</p>
 <div class="evidence">
-<span class="icon">🔹</span> <strong>点击查看详情：</strong>
-<button aria-controls="s3-chanpinerweima" aria-expanded="false" class="clickable-text" data-target="s3-chanpinerweima" type="button">产品使用二维码</button>、
-                    <button aria-controls="s3-zhujiemian" aria-expanded="false" class="clickable-text" data-target="s3-zhujiemian" type="button">主界面截图</button>、
-                    <button aria-controls="s3-liuchengtu" aria-expanded="false" class="clickable-text" data-target="s3-liuchengtu" type="button">心理危机调度流程图</button>
+<span class="icon">🔹</span> <strong>作品内容</strong>
+<button aria-controls="s3-chanpinerweima" aria-expanded="false" class="clickable-text" data-target="s3-chanpinerweima" type="button">产品使用二维码</button> <button aria-controls="s3-zhujiemian" aria-expanded="false" class="clickable-text" data-target="s3-zhujiemian" type="button">主界面截图</button> <button aria-controls="s3-liuchengtu" aria-expanded="false" class="clickable-text" data-target="s3-liuchengtu" type="button">心理危机调度流程图</button>
 </div>
 <!-- 内容展示区域 for 《浙大·AI心理一点通》 -->
 <div class="content-display-area" id="s3-chanpinerweima">
@@ -542,89 +1742,199 @@
 <div class="content-display-area" id="s3-zhujiemian">
 <h4>主界面截图</h4>
 <img alt="AI心理一点通主界面截图" loading="lazy" src="placeholder_xinli_main_ui.png"/>
-<p><em>注：该图为AI心理一点通的网页版主界面截图（还有小程序版）。</em></p>
+<p>AI心理一点通 · 网页版界面</p>
 </div>
 <div class="content-display-area" id="s3-liuchengtu">
 <h4>心理危机调度流程图</h4>
 <img alt="心理危机调度流程图" loading="lazy" src="xinli-weiji-liuchengtu.png"/>
-<p><em>注：AI心理一点通技术路线图（心理机器人·后台调度·流程逻辑）</em></p>
+<p>AI心理一点通 · 心理危机调度流程</p>
 </div>
 </div>
-</div>
-<div class="section" id="history">
-<div class="section-title">
-<span class="icon">📊</span>
-<h3>发展历程</h3>
-</div>
+<div class="product-gallery"><figure><button aria-label="放大查看：浙大·AI思政课一点通 · 产品海报" class="media-image" data-caption="浙大·AI思政课一点通 · 产品海报" data-image="assets-202611-update/sizheng-poster.jpg" type="button"><img alt="浙大·AI思政课一点通 · 产品海报" loading="lazy" src="assets-202611-update/sizheng-poster.jpg"/></button><figcaption>思政课专用AI学习助手 <a href="https://sizheng.zju-course.cn/" rel="noopener noreferrer" target="_blank">访问产品</a></figcaption></figure><figure><button aria-label="放大查看：浙大·AI心理一点通 · 产品海报" class="media-image" data-caption="浙大·AI心理一点通 · 产品海报" data-image="assets-202611-update/psychology-poster.jpg" type="button"><img alt="浙大·AI心理一点通 · 产品海报" loading="lazy" src="assets-202611-update/psychology-poster.jpg"/></button><figcaption>大学生心理成长支持 <a href="https://xinli.zju-course.cn/" rel="noopener noreferrer" target="_blank">访问产品</a></figcaption></figure><figure class="interface-figure"><button aria-label="放大查看：浙大·AI思政课一点通 · 实际产品界面" class="media-image" data-caption="浙大·AI思政课一点通 · 实际产品界面" data-image="assets-202611-update/sizheng-interface.png" type="button"><img alt="浙大·AI思政课一点通 · 实际产品界面" loading="lazy" src="assets-202611-update/sizheng-interface.png"/></button><figcaption>课程导学、观点辨析、材料研读与学习工具 <button data-caption="浙大·AI思政课一点通 · 实际产品界面" data-image="assets-202611-update/sizheng-interface.png" type="button">放大查看界面</button></figcaption></figure></div></div><section class="section" id="personal-apps"><div class="section-title"><h3>个人软件与交互作品</h3></div><div class="update-grid"><article class="update-card"><div class="update-date">DESKTOP APPLICATION</div><h4>AI 日程提醒助手</h4><p>围绕自己的工作节奏开发本地桌面应用，把日程整理、提醒与历史记录结合起来，支持持续积累和检索日常安排。当前作为个人工具使用。</p><p class="source-note">本地开发与使用 · 桌面应用</p></article><article class="update-card"><div class="update-date">INTERACTIVE LEARNING</div><h4>交互式学习资源</h4><p>将心理健康教材内容转化为心理测验、知识消消乐、问题图谱和情境交互页面。关注题目、反馈和交互流程之间的衔接，支持学生在操作中理解、练习与反思。</p><p class="source-note">内容设计 · 网页交互 · 教学资源制作</p></article></div></section><section class="section" id="robotics"><div class="section-title"><h3>机器人与跨学科实践</h3></div><div class="robotics-feature"><button class="image-open" data-caption="强鹰2025机器人班 · 交流现场" data-image="入围强鹰2025机器人班.png" type="button"><img alt="杨幸参加强鹰机器人班交流" loading="lazy" src="入围强鹰2025机器人班.png"/><span>查看现场照片 </span></button><div><p class="eyebrow">ROBOTICS · HUMAN–AI INTERACTION</p><h4>让技术讨论回到人的需求。</h4><p>2025年入围“强鹰机器人班”。结合心理学、教育学背景参与机器人方向交流，关注智能设备如何进入学习、陪伴与家庭场景。</p><p>在 AI Vision 的内容实践中，持续跟踪消费机器人与交互硬件，把产品观察与人机交互问题相联系。</p></div></div></section>
+<details class="section archive-fold" id="history"><summary><span><strong>发展历程</strong><small>2023—2026 · 从教育智能体研发到课程与硬件研究</small></span><b aria-hidden="true">+</b></summary><div class="archive-content">
 <div class="timeline">
 <div class="timeline-item">
 <div class="timeline-date">2023年2月--2024年4月</div>
 <div class="timeline-content">参与AI与心理健康数字教材研发，探索基于大模型与知识库的课程问答助教。</div>
-</div>
-<div class="timeline-item">
+</div><div class="timeline-item">
 <div class="timeline-date">2023年12月--2024年3月</div>
 <div class="timeline-content">参与团队“AI思政课一点通”研发，相关项目入选浙江大学“AI for Education”教学研究重点项目。</div>
-</div>
-<div class="timeline-item">
+</div><div class="timeline-item">
 <div class="timeline-date">2024年9月</div>
 <div class="timeline-content">完成2.0版系统部署，试用落地浙江大学、浙江万里学院、浙江科技大学、厦门医学院等多所大学</div>
-</div>
-<div class="timeline-item">
+</div><div class="timeline-item">
 <div class="timeline-date">2025年2月</div>
 <div class="timeline-content">完成3.0版升级，上线浙大先生平台，持续开展公益推广。</div>
-</div>
-<div class="timeline-item">
+</div><div class="timeline-item">
 <div class="timeline-date">2025 年 4 月</div>
 <div class="timeline-content">升级至4.0版本，围绕知识问答、心理支持、价值观对话三个模块，迭代用户意图识别、模块调用与多轮对话。</div>
-</div>
-<div class="timeline-item"><div class="timeline-date">2026年4月—7月</div><div class="timeline-content">策划并主讲公益AI应用精品课程，参与图书馆X-Lab教学协作，持续开发AI游戏、个人助手与应用原型实操课程。</div></div><div class="timeline-item"><div class="timeline-date">2026年8月</div><div class="timeline-content">团队作品“AI思政课一点通”入选全国高校网络教育优秀作品推选展示活动“AI+思政”类优秀推广作品公示名单。</div></div></div>
-</div>
-<div class="section" id="reports">
-<div class="section-title">
-<span class="icon">📎</span>
-<h3>公开报道与历史资料</h3>
-</div>
+</div><div class="timeline-item"><div class="timeline-date">2025年9月</div><div class="timeline-content">个人软件“多模块协同智能问答处理系统V1.0”完成软件著作权登记，登记号2025SR1741164。</div></div><div class="timeline-item"><div class="timeline-date">2025年12月</div><div class="timeline-content">团队发明专利申请“基于用户意图识别与多模块协同的AI问答方法及系统”取得预审合格通知书。</div></div><div class="timeline-item"><div class="timeline-date">2026年4月—7月</div><div class="timeline-content">策划并主讲公益AI应用精品课程，参与图书馆X-Lab教学协作，持续开发AI游戏、个人助手与应用原型实操课程。</div></div><div class="timeline-item"><div class="timeline-date">2026年8月</div><div class="timeline-content">团队作品“AI思政课一点通”入选全国高校网络教育优秀作品推选展示活动“AI+思政”类优秀推广作品公示名单。</div></div><div class="timeline-item"><div class="timeline-date">2026年</div><div class="timeline-content">担任 AI Vision 公众号主理人，持续开展个人与家庭 AI 硬件研究、选题策划与报道工作；迭代个人 AI 日程提醒助手与交互学习资源。</div></div><div class="timeline-item"><div class="timeline-date">2026年</div><div class="timeline-content">“基于用户意图识别与多模块协同的AI问答方法及系统”收到授予发明专利权通知书；申请人为浙江大学，发明人为杨幸。</div></div></div>
+</div></details>
+<details class="section archive-fold" id="reports"><summary><span><strong>更多报道与项目资料</strong><small>公开链接、产品入口与历史现场</small></span><b aria-hidden="true">+</b></summary><div class="archive-content">
 <style>
+
+
+
                 /* 添加图片相关样式 */
+
+
+
                 .materials-grid {
+
+
+
                     display: grid;
+
+
+
                     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+
+
                     gap: 1.5rem;
+
+
+
                     margin: 1.5rem 0;
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-card {
+
+
+
                     background: white;
+
+
+
                     border-radius: 12px;
+
+
+
                     overflow: hidden;
+
+
+
                     box-shadow: 0 4px 12px var(--shadow);
+
+
+
                     transition: transform 0.2s;
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-card:hover {
+
+
+
                     transform: translateY(-4px);
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-image {
+
+
+
                     width: 100%;
+
+
+
                     height: 200px;
+
+
+
                     object-fit: cover;
+
+
+
                     border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-content {
+
+
+
                     padding: 1rem;
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-title {
+
+
+
                     font-weight: bold;
+
+
+
                     color: var(--secondary);
+
+
+
                     margin-bottom: 0.5rem;
+
+
+
                 }
+
+
+
                 
+
+
+
                 .material-links {
+
+
+
                     margin-top: 0.5rem;
+
+
+
                 }
+
+
+
             </style>
 <div class="materials-grid">
 <!-- AI项目时间轴图 -->
@@ -639,7 +1949,7 @@
 </div>
 <!-- AI思政课版本迭代说明 -->
 <div class="material-card">
-<img alt="AI思政课一点通项目海报" class="material-image" loading="lazy" src="浙大·AI思政课一点通主海报.png"/>
+<img alt="AI思政课一点通项目海报" class="material-image" loading="lazy" src="assets-202611-update/sizheng-poster.jpg"/>
 <div class="material-content">
 <div class="material-title">AI思政课一点通发展历程</div>
 <div class="material-links">
@@ -708,6 +2018,9 @@
 <td>大学生心理健康教程（数字教材）</td>
 <td>
 <a href="https://mp.weixin.qq.com/s/xUCfy6Q6l9oQAjh9yG-8AQ" rel="noopener noreferrer" target="_blank">查看教材相关报道</a> | 
+
+
+
                         <a href="https://zjupsyebook.godaddysites.com/" rel="noopener noreferrer" target="_blank">访问教材介绍网页</a>
 </td>
 </tr>
@@ -765,9 +2078,8 @@
 </tr>
 </tr></tbody>
 </table></div>
-</div>
-<footer class="site-footer">杨幸 Nicola · AI教育实践与研究<br/>更新于2026年9月9日 · <a href="https://nicolazinx.github.io/academicprofile/" rel="noopener noreferrer" target="_blank">学术简历</a> · <a href="sources-2026.html">近期内容来源</a></footer></div>
+</div></details>
+<section class="section plain-news" id="news"><div class="section-title"><h3>新闻与公开报道</h3></div><article><div><time>2026-08-31</time><span>教育部思想政治工作司</span></div><a href="https://www.moe.gov.cn/jyb_xxgk/s5743/s5745/202608/t20260831_1448330.html" rel="noopener noreferrer" target="_blank">“AI思政课一点通”入选第八届全国高校网络教育优秀作品推选展示活动优秀推广作品公示名单</a></article><article><div><time>2026-07-20</time><span>中国青年报</span></div><a href="https://zqb.cyol.com/pc/content/202607/20/content_428370.html" rel="noopener noreferrer" target="_blank">为AI大模型配一颗“更懂思政”的大脑</a></article><article><div><time>2026-07-06</time><span>彩虹人生 · 求是调研队</span></div><a href="https://mp.weixin.qq.com/s/XSSf7DujG4BBcdR0S1gOlQ" rel="noopener noreferrer" target="_blank">智启求是，能创未来｜AI技术应用实操精品课程（第一期）精彩回顾</a></article><article><div><time>2025-10-24</time><span>留学浙大</span></div><a href="https://mp.weixin.qq.com/s/WuCjND7ebe1miiSlm7VWew" rel="noopener noreferrer" target="_blank">古今联通，生动可视</a></article><article><div><time>2025-05-30</time><span>留学浙大</span></div><a href="https://mp.weixin.qq.com/s/cR1i8vBdYPNEGQM87DBpQw" rel="noopener noreferrer" target="_blank">与AI共舞，引领智慧写作</a></article><a class="all-news-link" href="news-media/index.html">查看全部新闻与成果</a></section><section class="section contact-panel" id="contact"><div><p class="eyebrow">LET'S BUILD SOMETHING USEFUL</p><h3>教育、产品与传播，<br/>从一个具体问题开始合作。</h3><p>AI 应用课程与工作坊 · 教育智能体与数字资源 · AI 硬件研究与内容</p></div><div class="contact-actions"><a href="tel:13476250119">134 7625 0119 </a><a download="" href="杨幸_AI与产品实践简历_20261128.pdf">下载中文简历 PDF </a><a download="" href="杨幸_AI与产品实践简历_20261128.docx">下载可编辑简历 Word </a></div></section><footer class="site-footer"><p>杨幸 Nicola · AI 教育、产品实践与硬件研究</p><p><a href="news-media/index.html">新闻与成果</a> · <a href="../academicprofile/index.html" rel="noopener noreferrer" target="_blank">学术简历 </a> · <a href="#contact">合作联系</a></p></footer></div>
 <!-- 新增JavaScript代码 -->
-<script>document.addEventListener('DOMContentLoaded',()=>{const buttons=[...document.querySelectorAll('.clickable-text')],areas=[...document.querySelectorAll('.content-display-area')];buttons.forEach(button=>button.addEventListener('click',()=>{const target=document.getElementById(button.dataset.target),wasOpen=button.getAttribute('aria-expanded')==='true';areas.forEach(area=>area.classList.remove('active'));buttons.forEach(b=>{b.classList.remove('active');b.setAttribute('aria-expanded','false')});if(target&&!wasOpen){target.classList.add('active');button.classList.add('active');button.setAttribute('aria-expanded','true')}}))});</script></body>
+<script>document.addEventListener('DOMContentLoaded',()=>{const buttons=[...document.querySelectorAll('.clickable-text')],areas=[...document.querySelectorAll('.content-display-area')];buttons.forEach(button=>button.addEventListener('click',()=>{const target=document.getElementById(button.dataset.target),wasOpen=button.getAttribute('aria-expanded')==='true';areas.forEach(area=>area.classList.remove('active'));buttons.forEach(b=>{b.classList.remove('active');b.setAttribute('aria-expanded','false')});if(target&&!wasOpen){target.classList.add('active');button.classList.add('active');button.setAttribute('aria-expanded','true')}}))});</script><dialog aria-labelledby="photo-caption" id="photo-dialog"><button aria-label="关闭照片" class="dialog-close" type="button">关闭 ×</button><img alt="杨幸 AI项目与教学资料"/><p id="photo-caption"></p></dialog><script defer="" src="portfolio-202611.js"></script><script src="portfolio-refined.js"></script><script src="product-media.js"></script></body>
 </html>
-
