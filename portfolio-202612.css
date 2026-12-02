@@ -18,3 +18,5 @@
 @media(max-width:1100px){.certificate-frame.landscape{width:260px;height:186px}}
 @media(max-width:760px){.certificate-frame.landscape{width:160px;height:117px}.textbook-project{grid-template-columns:115px 1fr}.textbook-project img{width:115px;height:120px}.product-visual{aspect-ratio:16/9}}
 @media(max-width:370px){.certificate-frame.landscape{width:137px;height:101px}}
+
+.textbook-links{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:18px}.textbook-links button{font:inherit;background:none;border:0;padding:0;cursor:pointer;color:inherit}.textbook-links a,.textbook-links button{font-size:14px}
