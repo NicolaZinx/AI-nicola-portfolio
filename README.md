@@ -14,7 +14,7 @@
 
 index.html 为主页，portfolio-202612.css 与 portfolio-202612.js 为当前样式和交互；assets-202612/ 保存本版图片。旧资料文件保留，当前主页不加载旧版样式或光效脚本。
 
-downloads/ 提供最新三页AI简历（PDF、Word）与个人名片。ai-cv-print.html 为对应打印排版。二维码指向阿里云主站。
+downloads/ 提供最新三页AI简历（PDF、Word）与个人名片。ai-cv-print.html 为对应打印排版。二维码指向阿里云主站。名片已按高盛历史实卡的字排重制；二维码安排在背面，网站提供双面合图及含校样、单黑印版、压凸版的印制文件包。
 
 ## 本地预览
 
